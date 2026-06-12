@@ -1,0 +1,64 @@
+body
+{
+background-color: silver;
+}
+
+div{
+    padding:15pt;
+}
+
+
+
+
+div#pierwszy_hennig
+{
+size: 720pt;
+background-color:pink ;
+
+border-width: 7px;
+border-color: purple;
+border-radius: 12mm ;
+
+
+}  
+
+
+div#drugi_hennig
+{
+margin-left: auto; 
+margin-right: auto; 
+size: 920pt;
+background-color: lightgreen;
+
+border-width: 3px;
+border-color: rgb(0, 0, 0);
+border-radius: 13mm ;
+
+
+}
+
+
+div#trzeci_hennig 
+{
+margin-left: auto; 
+margin-right: auto; 
+size: 1120pt;
+background-color:lightblue ;
+
+border-width: 5px;
+border-color: darkblue;
+border-radius: 13mm ;
+
+}
+
+
+
+
+p{font-size:11pt;}  
+
+p:first-child
+{
+font-size:7mm;
+font-style:italic;
+}
+<!--Hennig Z65_css-->

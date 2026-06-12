@@ -1,0 +1,51 @@
+p#JEDEN:first-letter
+{
+    color: blue;
+    font-size: 116pt;
+}
+
+p#JEDEN
+{
+    font-size: 20;
+    color: navy;
+}
+
+
+
+p#DWA:first-letter
+{
+    color: silver;
+    font-size: 116pt;
+}
+
+p#DWA
+{
+    font-size: 20;
+    color: navy;
+}
+
+
+
+
+p#TRZY:first-line
+{
+    color:lightgreen;
+}
+
+p#TRZY{
+color:navy;
+}
+p#TRZY::first-letter
+{
+font-size: 115pt;
+}
+
+h1:first-letter
+{
+   font-size: 114pt;
+   color: silver;
+}
+
+h1::first-line{
+    color:purple;
+}

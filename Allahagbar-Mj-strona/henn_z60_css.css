@@ -1,0 +1,33 @@
+div{
+    color: red;
+    font-size: 2cm;
+}
+
+div#blok1_hennig
+{
+    width: 605px;
+    background-color: green;
+}
+div#blok2_hennig
+{
+    width: 605px;
+    background-color: green;
+}
+div#blok3_hennig
+{
+    width: 605px;
+    background-color: green;
+    
+}
+div#blok1_hennig:hover 
+{
+    background-color: gold;font-size:20mm;
+} 
+div#blok2_hennig:hover 
+{
+    background-color: yellow;font-size:20mm;
+} 
+div#blok3_hennig:hover 
+{
+    background-color:red ;font-size:20mm;
+} 

@@ -1,0 +1,144 @@
+<!DOCTYPE html> 
+<html lang="pl-PL"> 
+<head> 
+<META charset="UTF-8" HTTP-EQUIV="content-type" CONTENT="text/html; CHARSET=iso-8859-2"> 
+</head> 
+<body> 
+<h1>Kod HTML</h1>
+<textarea>
+<!DOCTYPE html> 
+<html lang="pl-PL"> 
+<head> 
+<META charset="UTF-8" HTTP-EQUIV="content-type" CONTENT="text/html; CHARSET=iso-8859-2"> 
+</head> 
+<link rel="stylesheet" type="text/css" href="henn_z65_css.css"/> 
+<body> 
+
+<div id="pierwszy_hennig"><p id="">
+Pierwszy akapit/pierwszy DIV--> nazwisko ucznia np. Nowak
+nazwa ID akapitu id="pierwszy_henn"
+</p><br>
+<p>Drugi akapit/pierwszy DIV<br>
+    pierwszy akapit--> p:first-child {font-size:7mm;font-style:italic;}<br>
+    bo numer nieparzysty w dzienniku<br>
+    pozosałe akapity-->p{font-size:11pt;} bo numer nieparzysty<br>
+    szerokość bloku = 700+5*4=720pt<br>
+    pierwszy DIV--> kolor różowy<br>
+</p>
+<p>
+    trzeci akapit/pierwszy DIV <br>
+    pierwszy DIV-->obramowanie fioletowe DIV<br>
+    pierwszy DIV-->obramowanie grubość 7px, ciągłe<br>
+    pierwszy DIV-->r1=7mm+5(Oskar)=12mm<br>
+</p>
+</div>
+
+
+
+<div id="drugi_hennig"><p id="">
+Pierwszy akapit/drugi DIV--> nazwisko ucznia np. Nowak
+nazwa ID akapitu id="drugi_henn"
+</p><br>
+<p>Drugi akapit/drugi DIV<br>
+    drugi DIV--> kolor zielony<br>
+</p>
+<p>
+    trzeci akapit/drugi DIV <br>
+    drugi DIV-->obramowanie zielone DIV<br>
+    drugi DIV-->obramowanie grubość 3px, ciągłe<br>
+    drugi DIV-->r1=7mm+6(Hennig)=13mm<br>
+</p>
+</div>
+
+
+
+<div id="trzeci_hennig"><p id="">
+Pierwszy akapit/trzeci DIV--> nazwisko ucznia np. Nowak
+nazwa ID akapitu id="trzeci_henn"
+</p><br>
+<p>Drugi akapit/trzeci DIV<br>
+    trzeci DIV--> kolor niebieski<br>
+</p>
+<p>
+    trzeci akapit/trzeci DIV <br>
+    trzeci DIV-->obramowanie granatowy DIV<br>
+    trzeci DIV-->obramowanie grubość 5px, ciągłe<br>
+    trzeci DIV-->r1=7mm+6(Czerwiec)=13mm<br>
+</p>
+</div>
+
+</body>
+</html>
+<!--Hennig Z65_html-->
+</textarea>
+<h1>Kod CSS</h1>
+<textarea>
+body
+{
+background-color: silver;
+}
+
+div{
+    padding:15pt;
+}
+
+
+
+
+div#pierwszy_hennig
+{
+size: 720pt;
+background-color:pink ;
+
+border-width: 7px;
+border-color: purple;
+border-radius: 12mm ;
+
+
+}  
+
+
+div#drugi_hennig
+{
+margin-left: auto; 
+margin-right: auto; 
+size: 920pt;
+background-color: lightgreen;
+
+border-width: 3px;
+border-color: rgb(0, 0, 0);
+border-radius: 13mm ;
+
+
+}
+
+
+div#trzeci_hennig 
+{
+margin-left: auto; 
+margin-right: auto; 
+size: 1120pt;
+background-color:lightblue ;
+
+border-width: 5px;
+border-color: darkblue;
+border-radius: 13mm ;
+
+}
+
+
+
+
+p{font-size:11pt;}  
+
+p:first-child
+{
+font-size:7mm;
+font-style:italic;
+}
+<!--Hennig Z65_css-->
+</textarea>
+
+</body>
+</html>
+<!--Hennig Z65_kod-->
